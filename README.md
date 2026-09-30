@@ -15,6 +15,13 @@ Alpha status implies:
 
 This is an implementation that started out with a need to represent information from DC3DD in CASE format.
 
+### Ontology version
+
+This wrapper targets the historical CASE v0.1.0 prototype. Its converter and
+[bundled example](wrapper-prototype/proto/test_dc3dd.json) use the namespace
+`http://case.example.org/core#`. Review the mapping before using the output
+with a later CASE release.
+
 ### Description
 
 During discussions with the current maintainer it was established that the tool is meant to be easy, fast, and lightweght.
